@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Morada Certa Imóveis — demonstração</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <p class="marca">Morada Certa Imóveis</p>
+  <nav aria-label="Navegação principal">
+    <a href="#imoveis">Imóveis</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#contato">Contato</a>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <h1>Encontre um lugar pra chamar de seu.</h1>
+    <p>Imobiliária fictícia, criada para demonstração de portfólio. Todos os imóveis, bairros, preços e contatos desta página são inventados.</p>
+  </section>
+
+  <section id="imoveis">
+    <h2>Imóveis em destaque (fictícios)</h2>
+    <form id="filtros" class="filtros">
+      <div>
+        <label for="f-tipo">Tipo</label>
+        <select id="f-tipo">
+          <option value="">Todos</option>
+          <option value="apartamento">Apartamento</option>
+          <option value="casa">Casa</option>
+          <option value="terreno">Terreno</option>
+        </select>
+      </div>
+      <div>
+        <label for="f-bairro">Bairro</label>
+        <select id="f-bairro"><option value="">Todos</option></select>
+      </div>
+      <div>
+        <label for="f-preco">Preço até</label>
+        <select id="f-preco">
+          <option value="">Sem limite</option>
+          <option value="300000">R$ 300 mil</option>
+          <option value="500000">R$ 500 mil</option>
+          <option value="800000">R$ 800 mil</option>
+        </select>
+      </div>
+      <button type="button" id="limpar">Limpar filtros</button>
+    </form>
+
+    <p id="contador" aria-live="polite"></p>
+    <ul id="lista" class="grade"></ul>
+    <p id="vazio" hidden>Nenhum imóvel fictício bate com esses filtros. Tenta afrouxar o preço.</p>
+  </section>
+
+  <section id="sobre">
+    <h2>Sobre</h2>
+    <p>Texto de exemplo. Numa página real, aqui entrariam a história da imobiliária, a região atendida e o CRECI da empresa. Nada disso existe neste projeto de demonstração.</p>
+  </section>
+
+  <section id="contato">
+    <h2>Contato</h2>
+    <p>Contato fictício: contato@exemplo.invalid — endereço e telefone inventados apenas para compor o layout.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Morada Certa Imóveis — projeto de demonstração, sem imóveis reais à venda.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
